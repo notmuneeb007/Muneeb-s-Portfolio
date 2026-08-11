@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Terms of Service — Abdul Muneeb</title>
+<meta name="description" content="Terms of service for Abdul Muneeb's portfolio website." />
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+<script>
+  (function () {
+    try {
+      var stored = localStorage.getItem('am-theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.classList.toggle('dark', theme === 'dark');
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<header class="navbar scrolled">
+  <div class="container navbar-inner">
+    <a href="index.html" class="brand">Abdul<span>.</span>Muneeb</a>
+    <a href="index.html#contact" class="btn btn-primary">Hire Me</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-header">
+    <div class="glow" aria-hidden="true"></div>
+    <div class="container">
+      <span class="eyebrow"><span class="dot"></span> Legal</span>
+      <h1>Terms of Service</h1>
+      <p>Last updated: July 2026</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container legal-content">
+      <section>
+        <h2>1. Acceptance of Terms</h2>
+        <p>By using this website, you agree to these terms of service. If you do not agree, please discontinue use of the site.</p>
+      </section>
+      <section>
+        <h2>2. Intellectual Property</h2>
+        <p>All content on this site, including project descriptions, design and written content, is the property of Abdul Muneeb unless otherwise noted, and may not be reproduced without permission.</p>
+      </section>
+      <section>
+        <h2>3. Project Placeholders</h2>
+        <p>Some projects listed are realistic demonstration builds created to showcase skill and process. Live demo and repository links are illustrative pending publication of real client work.</p>
+      </section>
+      <section>
+        <h2>4. Engagement Terms</h2>
+        <p>Any freelance engagement discussed via the contact form is subject to a separate written agreement covering scope, timeline and payment before work begins.</p>
+      </section>
+      <section>
+        <h2>5. Limitation of Liability</h2>
+        <p>This website and its content are provided as-is. Reasonable effort is made to keep information accurate and up to date, but no guarantee is made regarding completeness.</p>
+      </section>
+      <section>
+        <h2>6. Contact</h2>
+        <p>Questions about these terms can be sent to <a href="mailto:abdulmuneebca2@gmail.com" style="color:var(--accent-text)">abdulmuneebca2@gmail.com</a>.</p>
+      </section>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-bottom" style="border-top:none">
+    <p>© <span id="year"></span> Abdul Muneeb. All rights reserved.</p>
+    <div class="legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

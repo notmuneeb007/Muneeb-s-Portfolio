@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Abdul Muneeb — Full Stack Developer</title>
+<meta name="description" content="Abdul Muneeb is a full stack developer from Lahore building fast, well-crafted web applications with React, Node.js and modern tooling." />
+<meta name="theme-color" content="#3D4127" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Abdul Muneeb — Full Stack Developer" />
+<meta property="og:description" content="Full stack developer from Lahore. React, Node.js, and modern web engineering." />
+
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+
+<script>
+  (function () {
+    try {
+      var stored = localStorage.getItem('am-theme');
+      var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.classList.toggle('dark', theme === 'dark');
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<a href="#main" class="sr-skip">Skip to content</a>
+<div id="scroll-progress"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="container navbar-inner">
+    <a href="#home" class="brand">Abdul<span>.</span>Muneeb</a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#testimonials" class="nav-link">Testimonials</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" aria-pressed="false">
+        <span class="knob">
+          <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </span>
+      </button>
+      <a href="#contact" class="btn btn-primary" style="display:none" id="hire-btn">Hire Me</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <svg class="contour-field" viewBox="0 0 1000 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g id="contour-group">
+        <path d="M -100 120 C 150 80, 350 160, 600 120 S 950 80, 1300 120" fill="none" stroke="currentColor" stroke-width="1.1" opacity="0.55"/>
+        <path d="M -100 146 C 150 100, 350 192, 600 146 S 950 100, 1300 146" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.51"/>
+        <path d="M -100 172 C 150 120, 350 224, 600 172 S 950 120, 1300 172" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.48"/>
+        <path d="M -100 198 C 150 140, 350 256, 600 198 S 950 140, 1300 198" fill="none" stroke="currentColor" stroke-width="1.1" opacity="0.45"/>
+        <path d="M -100 224 C 150 160, 350 288, 600 224 S 950 160, 1300 224" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.41"/>
+        <path d="M -100 250 C 150 180, 350 320, 600 250 S 950 180, 1300 250" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.38"/>
+        <path d="M -100 276 C 150 200, 350 352, 600 276 S 950 200, 1300 276" fill="none" stroke="currentColor" stroke-width="1.1" opacity="0.35"/>
+        <path d="M -100 302 C 150 220, 350 384, 600 302 S 950 220, 1300 302" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.31"/>
+        <path d="M -100 328 C 150 240, 350 416, 600 328 S 950 240, 1300 328" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.28"/>
+      </g>
+    </svg>
+
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow reveal"><span class="dot"></span> Available for freelance work — Lahore, Pakistan</span>
+        <h1 class="balance reveal d1">Full stack developer, 15, building things that ship.</h1>
+        <div class="hero-typed reveal d2"><span id="typed-text"></span><span class="cursor"></span></div>
+        <p class="lede reveal d3">
+          I started coding at 10. Since then it has been late nights, countless rebuilds, and a deep belief
+          that consistency beats talent. Today I design and build full stack web applications end to end —
+          from database schema to the last pixel.
+        </p>
+        <div class="hero-ctas reveal d4">
+          <a href="#contact" class="btn btn-primary">
+            Hire Me
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+          <a href="#projects" class="btn btn-outline">View Projects</a>
+          <a href="assets/resume.pdf" download class="btn btn-ghost">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
+            Resume
+          </a>
+        </div>
+        <div class="hero-stats reveal d5">
+          <div><div class="stat-value"><span class="counter" data-target="1.5" data-decimals="1">0</span><span class="suffix">yrs</span></div><div class="stat-label">Years Coding</div></div>
+          <div><div class="stat-value"><span class="counter" data-target="14">0</span><span class="suffix">+</span></div><div class="stat-label">Projects Built</div></div>
+          <div><div class="stat-value"><span class="counter" data-target="22">0</span><span class="suffix">+</span></div><div class="stat-label">Technologies</div></div>
+          <div><div class="stat-value"><span class="counter" data-target="340">0</span><span class="suffix">+</span></div><div class="stat-label">Coffee Cups</div></div>
+        </div>
+      </div>
+
+      <div class="editor-wrap reveal d3" id="editor-wrap">
+        <div class="editor" id="editor">
+          <div class="editor-bar">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="name">developer.js</span>
+          </div>
+          <pre><span class="key">const</span> developer = {
+  name: <span class="str">'Abdul Muneeb'</span>,
+  age: <span class="str">15</span>,
+  codingSince: <span class="str">10</span>,
+  stack: [<span class="str">'React'</span>, <span class="str">'Node'</span>],
+  available: <span class="key">true</span>
+};</pre>
+        </div>
+        <div class="float-badge b1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="2.2"/><path fill="none" stroke="currentColor" stroke-width="1" d="M12 1c5 3 8 7 8 11s-3 8-8 11c-5-3-8-7-8-11s3-8 8-11z" transform="rotate(60 12 12)"/><path fill="none" stroke="currentColor" stroke-width="1" d="M12 1c5 3 8 7 8 11s-3 8-8 11c-5-3-8-7-8-11s3-8 8-11z" transform="rotate(-60 12 12)"/><path fill="none" stroke="currentColor" stroke-width="1" d="M12 1c5 3 8 7 8 11s-3 8-8 11c-5-3-8-7-8-11s3-8 8-11z"/></svg></div>
+        <div class="float-badge b2" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 17V7l8-4 8 4v10l-8 4-8-4z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg></div>
+        <div class="float-badge b3" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></div>
+        <div class="float-badge b4" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.66 3.13 3 7 3s7-1.34 7-3V6M5 12v6c0 1.66 3.13 3 7 3s7-1.34 7-3v-6"/></svg></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>React <b>•</b> Node.js <b>•</b> Express <b>•</b> MongoDB <b>•</b> Tailwind CSS <b>•</b> JavaScript <b>•</b> Vite <b>•</b> Git <b>•</b></span>
+      <span>React <b>•</b> Node.js <b>•</b> Express <b>•</b> MongoDB <b>•</b> Tailwind CSS <b>•</b> JavaScript <b>•</b> Vite <b>•</b> Git <b>•</b></span>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="reveal">
+        <span class="eyebrow"><span class="dot"></span> The Story</span>
+        <h2 class="balance">1.5 years in, and still counting the coffee cups.</h2>
+        <p>
+          I have spent countless nights coding until 3 AM with music in one ear and a terminal in the
+          other. I believe consistent practice beats raw talent — and in a year and a half of focused
+          practice I have reached a level that usually takes developers much longer to reach.
+        </p>
+        <p>
+          Outside of code, you'll usually find me gaming or watching cricket — both of which have taught
+          me a fair amount about patience and strategy that carries over into how I debug and plan.
+        </p>
+        <a href="#services" class="about-link">See how I can help <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+      </div>
+      <div class="info-grid reveal d1">
+        <div class="info-card card"><div class="k">Started Coding</div><div class="v">Age 10</div></div>
+        <div class="info-card card"><div class="k">Current Focus</div><div class="v">Full Stack Dev</div></div>
+        <div class="info-card card"><div class="k">Education</div><div class="v">First Year</div></div>
+        <div class="info-card card"><div class="k">Based In</div><div class="v">Lahore, PK</div></div>
+      </div>
+    </div>
+
+    <div class="container" style="margin-top:5rem">
+      <div class="value-grid">
+        <div class="value-card card reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.6 4.9L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.1z"/><path d="M19 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>
+          <h3>How I Work</h3>
+          <p>Plan first, build in small verifiable pieces, and never ship something I have not tested myself.</p>
+        </div>
+        <div class="value-card card reveal d1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3L2 8l10 5 10-5-10-5z"/><path d="M6 10.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-5.5"/></svg>
+          <h3>How I Learn</h3>
+          <p>Mostly self-taught — documentation, real projects, and a lot of intentional debugging.</p>
+        </div>
+        <div class="value-card card reveal d2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 21V4a1 1 0 011-1h9l5 5v13"/><path d="M14 3v5h5"/></svg>
+          <h3>What Drives Me</h3>
+          <p>A clear goal: become one of the world's best full stack developers, one project at a time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="dot"></span> Skills</span>
+        <h2 class="balance">Scored honestly, not inflated.</h2>
+        <p>Every bar here reflects real, hands-on experience — not a wishlist. Filter by category to see where I am strongest.</p>
+      </div>
+
+      <div class="tabs" id="skill-tabs" role="tablist" aria-label="Skill categories"></div>
+      <div class="skills-grid" id="skills-grid"></div>
+    </div>
+
+    <div class="container" style="margin-top:5rem">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="dot"></span> At a Glance</span>
+        <h2 class="balance">Core strengths, visualized.</h2>
+      </div>
+      <div class="circular-grid" id="circular-grid">
+        <svg width="0" height="0" style="position:absolute">
+          <defs>
+            <linearGradient id="circGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#636B2F"/>
+              <stop offset="100%" stop-color="#D4DE95"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="dot"></span> Projects</span>
+        <h2 class="balance">Real builds, real stacks.</h2>
+        <p>Since I am early in my freelance journey, these are realistic project builds that show how I structure, design and ship an application end to end.</p>
+      </div>
+
+      <div class="filters-row reveal">
+        <div class="tabs" id="project-filters"></div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          <input type="search" id="project-search" placeholder="Search projects or tech...">
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+      <p id="no-projects" style="display:none; text-align:center; margin-top:3rem; color:var(--text-soft)">No projects match that search. Try a different keyword or category.</p>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="dot"></span> Experience</span>
+        <h2 class="balance">Practical experience, built one project at a time.</h2>
+        <p>No corporate roles yet — just consistent, documented, independent practice that mirrors how a real dev team ships work.</p>
+      </div>
+      <div class="timeline" id="experience-timeline"></div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="section" id="education">
+    <div class="container about-grid">
+      <div>
+        <div class="section-head reveal" style="margin-bottom:2rem">
+          <span class="eyebrow"><span class="dot"></span> Education</span>
+          <h2 class="balance">School, self-study, and everything in between.</h2>
+        </div>
+        <div class="timeline" id="education-timeline"></div>
+      </div>
+      <div class="card reveal d1" style="padding:1.6rem; border-radius:1rem; height:fit-content">
+        <span class="eyebrow"><span class="dot"></span> What's Next</span>
+        <h3 style="margin-top:.7rem; font-size:1.05rem">Future Goals</h3>
+        <ul id="future-goals" style="margin-top:1rem; display:flex; flex-direction:column; gap:.7rem"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="dot"></span> Services</span>
+        <h2 class="balance">How I can help.</h2>
+        <p>Focused, full stack services — pick a single piece or the whole build.</p>
+      </div>
+      <div class="services-grid" id="services-grid"></div>
+    </div>
+
+    <div class="container" style="margin-top:5rem; max-width:42rem">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="dot"></span> FAQ</span>
+        <h2 class="balance">Common questions.</h2>
+      </div>
+      <div class="accordion reveal" id="faq-accordion"></div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATES ============ -->
+  <section class="section" id="certificates">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="dot"></span> Certificates</span>
+        <h2 class="balance">Courses and certifications.</h2>
+        <p>Structured learning that backs up the hands-on project work.</p>
+      </div>
+      <div class="cert-grid" id="cert-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section section-alt" id="testimonials">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="dot"></span> Kind Words</span>
+        <h2 class="balance">What people say after working with me.</h2>
+      </div>
+      <div class="testi-grid" id="testi-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="dot"></span> Contact</span>
+        <h2 class="balance">Let's talk about your project.</h2>
+        <p>Fill out the form or reach out directly — sending the form opens a pre-filled email in your mail app.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="contact-card card">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+            <div><div class="k">Email</div><a class="v" href="mailto:abdulmuneebca2@gmail.com">abdulmuneebca2@gmail.com</a></div>
+          </div>
+          <div class="contact-card card">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .3 2 .7 3a2 2 0 01-.4 2.1L8 10.1a16 16 0 006 6l1.3-1.4a2 2 0 012.1-.4c1 .4 2 .6 3 .7a2 2 0 011.7 2z"/></svg></div>
+            <div><div class="k">Phone</div><a class="v" href="tel:03127524361">0312 7524361</a></div>
+          </div>
+          <div class="contact-card card">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="k">Location</div><div class="v">Samanabad, Lahore, Pakistan</div></div>
+          </div>
+          <div class="contact-card card">
+            <div><div class="k">Availability</div><p style="margin-top:.4rem; font-size:.85rem; color:var(--text-soft); line-height:1.6">Currently open to new freelance projects. Typical response time is under 24 hours.</p></div>
+          </div>
+        </div>
+
+        <div class="form-card card reveal d1">
+          <div class="form-success" id="form-success">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>
+            <h3>Sending your message…</h3>
+            <p>Please wait while your message is being sent.</p>
+          </div>
+
+          <form id="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="field-group">
+                <label for="f-name">Full Name</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required>
+                <span class="field-error" data-error-for="name"></span>
+              </div>
+              <div class="field-group">
+                <label for="f-email">Email Address</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required>
+                <span class="field-error" data-error-for="email"></span>
+              </div>
+              <div class="field-group">
+                <label for="f-phone">Phone (optional)</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+92 3XX XXXXXXX">
+                <span class="field-error" data-error-for="phone"></span>
+              </div>
+              <div class="field-group">
+                <label for="f-subject">Subject</label>
+                <input id="f-subject" name="subject" type="text" required>
+                <span class="field-error" data-error-for="subject"></span>
+              </div>
+              <div class="field-group full">
+                <label for="f-message">Message</label>
+                <textarea id="f-message" name="message" rows="5" required></textarea>
+                <span class="field-error" data-error-for="message"></span>
+              </div>
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary" id="submit-btn">
+                  <span id="submit-label">Send Message</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2 class="balance">Have a project in mind? Let's build something worth shipping.</h2>
+        <p>Currently taking on new freelance projects — from landing pages to full applications.</p>
+        <div class="cta-actions">
+          <a href="#contact" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.4 8.4 0 01-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.4 8.4 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+            Contact Me
+          </a>
+          <a href="mailto:abdulmuneebca2@gmail.com" class="btn btn-outline">abdulmuneebca2@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <a href="#home" class="brand">Abdul<span>.</span>Muneeb</a>
+      <p class="tagline">I build fast, well-crafted web applications — and I started at 10.</p>
+      <div class="social-row">
+        <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.88-2.78.61-3.37-1.2-3.37-1.2-.45-1.18-1.11-1.5-1.11-1.5-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05a9.3 9.3 0 015 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0022 12.25C22 6.58 17.52 2 12 2z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5.001A2.5 2.5 0 014.98 3.5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C21.8 8.65 23 10.8 23 14.05V21h-4v-6.2c0-1.48-.03-3.38-2.06-3.38-2.07 0-2.39 1.62-2.39 3.28V21h-4V9z"/></svg></a>
+        <a href="#" aria-label="Twitter / X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23.3 22h-7l-5.5-7.2L4.4 22H1.3l8.1-9.3L1 2h7.2l5 6.6L18.9 2zm-1.2 18h1.7L7.4 4H5.6l12.1 16z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+      </div>
+    </div>
+
+    <div>
+      <h4>Navigate</h4>
+      <div class="footer-links">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#services">Services</a>
+      </div>
+    </div>
+
+    <div>
+      <h4>More</h4>
+      <div class="footer-links">
+        <a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#testimonials">Testimonials</a>
+        <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a>
+      </div>
+      <div class="footer-contact">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> abdulmuneebca2@gmail.com</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .3 2 .7 3a2 2 0 01-.4 2.1L8 10.1a16 16 0 006 6l1.3-1.4a2 2 0 012.1-.4c1 .4 2 .6 3 .7a2 2 0 011.7 2z"/></svg> 0312 7524361</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg> Samanabad, Lahore, Pakistan</div>
+      </div>
+    </div>
+
+    <div>
+      <h4>Stay in the Loop</h4>
+      <p class="tagline">Occasional notes on new projects and what I am learning.</p>
+      <form class="newsletter-form" id="newsletter-form">
+        <label for="nl-email" class="sr-only">Email address</label>
+        <input id="nl-email" type="email" placeholder="you@email.com" required>
+        <button type="submit" aria-label="Subscribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></button>
+      </form>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> Abdul Muneeb. All rights reserved.</p>
+    <div class="legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div id="toast-stack" aria-live="polite"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
