@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://notmuneeb007.github.io/Muneeb-s-Portfolio/sitemap.xml
